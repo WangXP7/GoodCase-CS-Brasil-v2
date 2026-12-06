@@ -1,0 +1,10 @@
+{
+  "title": "巴西街区对战 · CS BRASIL v2",
+  "upstream": "corosolto/client",
+  "upstreamRevision": "b814e8b7b4c6b35bbdd41237a6998d53675984d3",
+  "status": "project-information",
+  "site": "https://wangxp7.github.io/GoodCase-CS-Brasil-v2/",
+  "license": "https://github.com/corosolto/client/blob/b814e8b7b4c6b35bbdd41237a6998d53675984d3/LICENSE",
+  "sourceSnapshot": "https://github.com/WangXP7/GoodCase.xAI/tree/threejs-source/cs-brasil-v2",
+  "releaseRequirements": "准备许可明确的单机机器人版资源，附带对应源码；依次验证选图、开局及一轮对局。"
+}
